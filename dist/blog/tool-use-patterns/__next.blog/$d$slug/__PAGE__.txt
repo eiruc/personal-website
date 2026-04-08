@@ -1,0 +1,183 @@
+1:"$Sreact.fragment"
+2:I[64523,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js","/_next/static/chunks/0qecr474u_xsi.js"],""]
+3:I[77821,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js","/_next/static/chunks/0qecr474u_xsi.js"],"default"]
+4:I[69462,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js","/_next/static/chunks/0qecr474u_xsi.js"],"default"]
+9:I[58881,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+5:T1284,
+# 智能体的工具使用模式
+
+工具使用（Tool Use）是现代智能体的核心能力之一。通过调用外部工具，智能体可以突破自身能力的限制，完成更加复杂的任务。
+
+## 为什么工具使用很重要？
+
+大语言模型虽然强大，但存在以下限制：
+
+1. **知识时效性**：训练数据有截止日期，无法获取最新信息
+2. **计算能力**：无法进行精确的数学计算
+3. **外部交互**：无法直接访问外部系统
+4n. **实时数据**：无法获取当前的天气、股票等信息
+
+通过工具使用，智能体可以克服这些限制。
+
+## 常见的工具使用模式
+
+### 1. ReAct 模式
+
+**ReAct**（Reasoning + Acting）是最经典的工具使用模式。它将思考（Reasoning）和行动（Acting）交替进行：
+
+```
+思考：我需要查询北京的天气
+行动：调用 weather_api(location="北京")
+观察：北京今天晴天，25°C
+思考：现在我知道天气情况了，可以给出建议
+```
+
+这种模式的优势在于透明性——我们可以清楚地看到智能体的推理过程。
+
+### 2. Plan-and-Solve 模式
+
+与 ReAct 的逐步推进不同，**Plan-and-Solve** 模式先制定完整的计划，然后执行：
+
+1. **规划阶段**：分析任务，制定详细步骤
+2. **执行阶段**：按顺序执行每个步骤
+3. **验证阶段**：检查结果，必要时修正
+
+```python
+# Plan-and-Solve 示例
+def plan_and_solve(task):
+    # 规划
+    plan = llm.generate_plan(task)
+    
+    # 执行
+    results = []
+    for step in plan.steps:
+        result = execute_step(step)
+        results.append(result)
+    
+    # 验证
+    final_answer = llm.verify_and_combine(results)
+    return final_answer
+```
+
+### 3. Toolformer 风格
+
+**Toolformer** 方法让模型学习何时以及如何使用工具，将工具调用作为文本生成的一部分：
+
+```
+用户：北京到上海的火车时刻表是什么？
+
+助手：我来为您查询。[SEARCH(北京到上海 火车)]
+搜索结果：
+- G1 06:00-10:28 4小时28分
+- G3 07:00-11:28 4小时28分
+...
+
+根据搜索结果，以下是今天北京到上海的高铁时刻...
+```
+
+## 工具设计的最佳实践
+
+### 1. 清晰的工具描述
+
+每个工具都应该有清晰的描述，说明：
+
+- **功能**：这个工具能做什么？
+- **参数**：需要什么输入？
+- **返回值**：会输出什么？
+- **使用场景**：什么时候应该使用？
+
+```python
+def search_weather(location: str, date: str = "today") -> dict:
+    """
+    查询指定位置和日期的天气信息。
+    
+    Args:
+        location: 城市名称，如"北京"、"上海"
+        date: 日期，格式为"YYYY-MM-DD"，默认为今天
+    
+    Returns:
+        包含温度、天气状况、湿度等信息的字典
+    
+    Use when:
+        - 用户询问某个城市的天气
+        - 需要规划户外活动时
+    """
+    # 实现...
+```
+
+### 2. 错误处理
+
+工具调用可能会失败，智能体需要能够处理这些情况：
+
+- **超时**：工具响应时间过长
+- **错误**：工具返回错误信息
+- **无效结果**：返回的数据不符合预期
+
+### 3. 安全性考虑
+
+工具使用带来能力的同时也带来了风险：
+
+- **权限控制**：限制工具的可访问范围
+- **输入验证**：验证所有参数
+- **审计日志**：记录所有工具调用
+
+## 实际应用案例
+
+### 代码解释器
+
+让智能体能够编写和执行代码，解决复杂问题：
+
+```python
+# 用户询问：计算斐波那契数列前20项的和
+
+# 智能体生成代码
+code = """
+def fibonacci(n):
+    if n <= 1:
+        return n
+    return fibonacci(n-1) + fibonacci(n-2)
+
+total = sum(fibonacci(i) for i in range(20))
+print(f"前20项斐波那契数列的和: {total}")
+"""
+
+# 执行代码并得到结果
+result = execute_python(code)
+```
+
+### 知识检索
+
+通过搜索工具获取最新信息：
+
+```
+用户：最新的 iPhone 发布了什么新功能？
+
+智能体：
+1. 识别需要最新信息
+2. 调用搜索工具
+3. 提取关键信息
+4. 整理并呈现给用户
+```
+
+## 未来发展方向
+
+工具使用技术正在快速发展：
+
+1. **自动工具发现**：智能体自动发现和学习新工具
+2. **工具组合**：将多个工具组合成更强大的工作流
+3. **自适应选择**：根据任务动态选择最合适的工具
+4. **多模态工具**：支持图像、音频等多种类型的工具
+
+## 总结
+
+工具使用是现代智能体不可或缺的能力。通过合理设计和使用工具，我们可以大大扩展智能体的能力边界。掌握工具使用的模式和最佳实践，是构建强大智能体的关键。
+
+---
+
+*在下一篇文章中，我将分享如何构建一个支持工具使用的智能体框架。*
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-gray-50","children":[["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6","children":["$","$L2",null,{"href":"/blog","className":"inline-flex items-center text-gray-600 hover:text-indigo-600 transition-colors","children":[["$","$L3",null,{"iconNode":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]],"className":"lucide-arrow-left w-4 h-4 mr-2"}],"返回文章列表"]}]}],["$","article",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-20","children":[["$","header",null,{"className":"bg-white rounded-2xl border border-gray-100 p-8 sm:p-12 mb-8","children":[["$","div",null,{"className":"flex items-center gap-4 mb-6","children":[["$","span",null,{"className":"px-3 py-1 text-sm font-medium text-indigo-600 bg-indigo-50 rounded-full","children":"技术深度"}],["$","div",null,{"className":"flex items-center text-gray-400 text-sm","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M8 2v4","key":"1cmpym"}],["path",{"d":"M16 2v4","key":"4m81vk"}],["rect",{"width":"18","height":"18","x":"3","y":"4","rx":"2","key":"1hopcy"}],["path",{"d":"M3 10h18","key":"8toen8"}]],"className":"lucide-calendar w-4 h-4 mr-1"}],"2024年4月1日"]}],["$","div",null,{"className":"flex items-center text-gray-400 text-sm","children":[["$","$L3",null,{"iconNode":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 6v6l4 2","key":"mmk7yg"}]],"className":"lucide-clock w-4 h-4 mr-1"}],5," 分钟阅读"]}]]}],["$","h1",null,{"className":"text-3xl sm:text-4xl font-bold text-gray-900 mb-4","children":"智能体的工具使用模式"}],["$","p",null,{"className":"text-xl text-gray-600 mb-6","children":"深入探讨智能体如何使用外部工具来扩展能力边界，包括 ReAct、Plan-and-Solve 等经典模式。"}],["$","div",null,{"className":"flex flex-wrap gap-2","children":[["$","span","工具使用",{"className":"inline-flex items-center px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z","key":"vktsd0"}],["circle",{"cx":"7.5","cy":"7.5","r":".5","fill":"currentColor","key":"kqv944"}]],"className":"lucide-tag w-3 h-3 mr-1"}],"工具使用"]}],["$","span","ReAct",{"className":"inline-flex items-center px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full","children":[["$","$L3",null,{"iconNode":"$0:rsc:props:children:0:props:children:1:props:children:0:props:children:3:props:children:0:props:children:0:props:iconNode","className":"lucide-tag w-3 h-3 mr-1"}],"ReAct"]}],["$","span","规划",{"className":"inline-flex items-center px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full","children":[["$","$L3",null,{"iconNode":"$0:rsc:props:children:0:props:children:1:props:children:0:props:children:3:props:children:0:props:children:0:props:iconNode","className":"lucide-tag w-3 h-3 mr-1"}],"规划"]}],["$","span","模式",{"className":"inline-flex items-center px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full","children":[["$","$L3",null,{"iconNode":"$0:rsc:props:children:0:props:children:1:props:children:0:props:children:3:props:children:0:props:children:0:props:iconNode","className":"lucide-tag w-3 h-3 mr-1"}],"模式"]}]]}]]}],["$","div",null,{"className":"bg-white rounded-2xl border border-gray-100 p-8 sm:p-12","children":["$","$L4",null,{"content":"$5"}]}]]}],"$L6"]}],["$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"i1kTDa3bN4h4Fn27LxzFl"}
+6:["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-20","children":["$","div",null,{"className":"flex justify-between items-center","children":[["$","$L2",null,{"href":"/blog","className":"inline-flex items-center px-4 py-2 rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50 transition-colors","children":[["$","$L3",null,{"iconNode":"$0:rsc:props:children:0:props:children:0:props:children:props:children:0:props:iconNode","className":"lucide-arrow-left w-4 h-4 mr-2"}],"所有文章"]}],["$","$L2",null,{"href":"/timeline","className":"inline-flex items-center px-4 py-2 rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 transition-colors","children":"查看时间线"}]]}]}]
+7:["$","script","script-0",{"src":"/_next/static/chunks/0qecr474u_xsi.js","async":true}]
+8:["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]
+b:null

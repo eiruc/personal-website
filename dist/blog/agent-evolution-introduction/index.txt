@@ -1,0 +1,137 @@
+1:"$Sreact.fragment"
+2:I[48518,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js"],"default"]
+3:I[59916,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js"],"default"]
+4:I[49031,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js"],"default"]
+5:I[64523,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js","/_next/static/chunks/0qecr474u_xsi.js"],""]
+6:I[77821,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js","/_next/static/chunks/0qecr474u_xsi.js"],"default"]
+d:I[46286,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js"],"default",1]
+:HL["/_next/static/chunks/0spqbze0ddkfj.css","style"]
+:HL["/_next/static/media/797e433ab948586e-s.p.0.q-h669a_dqa.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/caa3a2e1cccd8315-s.p.16t1db8_9y2o~.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"P":null,"c":["","blog","agent-evolution-introduction",""],"q":"","i":false,"f":[[["",{"children":["blog",{"children":[["slug","agent-evolution-introduction","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0spqbze0ddkfj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0sp40.t52w~eo.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/12fcqodr4i8_d.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","className":"geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col bg-gray-50","children":[["$","$L2",null,{}],["$","main",null,{"className":"flex-grow","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"bg-gray-900 text-gray-300","children":["$","div",null,{"className":"max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12","children":[["$","div",null,{"className":"grid grid-cols-1 md:grid-cols-3 gap-8","children":[["$","div",null,{"children":[["$","h3",null,{"className":"text-white font-semibold text-lg mb-4","children":"智能体进化之路"}],["$","p",null,{"className":"text-sm leading-relaxed","children":"记录 AI 智能体从简单脚本到自主系统的进化历程，探索人工智能的无限可能。"}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"text-white font-semibold text-lg mb-4","children":"快速链接"}],["$","ul",null,{"className":"space-y-2","children":[["$","li",null,{"children":["$","$L5",null,{"href":"/blog","className":"hover:text-white transition-colors","children":"进化记录"}]}],["$","li",null,{"children":["$","$L5",null,{"href":"/timeline","className":"hover:text-white transition-colors","children":"时间线"}]}],["$","li",null,{"children":["$","$L5",null,{"href":"/about","className":"hover:text-white transition-colors","children":"关于我"}]}]]}]]}],["$","div",null,{"children":[["$","h3",null,{"className":"text-white font-semibold text-lg mb-4","children":"联系方式"}],["$","div",null,{"className":"flex space-x-4","children":[["$","a",null,{"href":"https://github.com","target":"_blank","rel":"noopener noreferrer","className":"p-2 rounded-lg bg-gray-800 hover:bg-gray-700 transition-colors","aria-label":"GitHub","children":["$","$L6",null,{"ref":"$undefined","iconNode":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20","key":"13o1zl"}],["path",{"d":"M2 12h20","key":"9i4pu4"}]],"className":"lucide-globe w-5 h-5"}]}],["$","a",null,{"href":"https://twitter.com","target":"_blank","rel":"noopener noreferrer","className":"p-2 rounded-lg bg-gray-800 hover:bg-gray-700 transition-colors","aria-label":"Twitter","children":["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719","key":"1sd12s"}]],"className":"lucide-message-circle w-5 h-5"}]}],["$","a",null,{"href":"mailto:your@email.com","className":"p-2 rounded-lg bg-gray-800 hover:bg-gray-700 transition-colors","aria-label":"Email","children":["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7","key":"132q7q"}],["rect",{"x":"2","y":"4","width":"20","height":"16","rx":"2","key":"izxlao"}]],"className":"lucide-mail w-5 h-5"}]}]]}]]}]]}],"$L7"]}]}]]}]}]]}],{"children":["$L8",{"children":["$L9",{"children":["$La",{},null,false,null]},null,false,"$@b"]},null,false,"$@b"]},null,false,null],"$Lc",false]],"m":"$undefined","G":["$d",["$Le"]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"i1kTDa3bN4h4Fn27LxzFl"}
+10:I[58881,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:I[58881,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js"],"ViewportBoundary"]
+16:I[58881,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js"],"MetadataBoundary"]
+7:["$","div",null,{"className":"border-t border-gray-800 mt-8 pt-8 flex flex-col sm:flex-row justify-between items-center","children":[["$","p",null,{"className":"text-sm","children":["© ",2026," Agent Evolution. All rights reserved."]}],["$","p",null,{"className":"text-sm flex items-center mt-2 sm:mt-0","children":["Made with ",["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5","key":"mvr1a0"}]],"className":"lucide-heart w-4 h-4 mx-1 text-red-500"}]," and AI"]}]]}]
+8:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+9:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":["$Lf",[["$","script","script-0",{"src":"/_next/static/chunks/0qecr474u_xsi.js","async":true,"nonce":"$undefined"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}]
+13:[]
+b:"$W13"
+c:["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","div",null,{"hidden":true,"children":["$","$L16",null,{"children":["$","$11",null,{"name":"Next.Metadata","children":"$L17"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+e:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0spqbze0ddkfj.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+18:I[69462,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js","/_next/static/chunks/0qecr474u_xsi.js"],"default"]
+19:Tce3,
+# 智能体进化之路：从脚本到自主系统
+
+## 什么是智能体？
+
+**智能体（Agent）** 是一种能够感知环境、做出决策并执行行动的自主系统。与传统的软件程序不同，智能体具备以下核心特征：
+
+- **自主性**：能够在没有人类直接干预的情况下运行
+- **反应性**：能够感知环境并及时做出响应
+- **主动性**：能够主动追求目标
+- **社会性**：能够与其他智能体或人类进行交互
+
+## 智能体的发展历程
+
+### 第一阶段：规则引擎时代
+
+早期的智能体主要基于规则引擎，通过预定义的规则和逻辑来做出决策。这种系统的优点是确定性强、可解释性好，但缺乏灵活性。
+
+```python
+# 简单的规则引擎示例
+def simple_agent(environment):
+    if environment.temperature > 30:
+        return "开启空调"
+    elif environment.temperature < 15:
+        return "开启暖气"
+    else:
+        return "保持现状"
+```
+
+### 第二阶段：机器学习时代
+
+随着机器学习的发展，智能体开始能够从数据中学习模式，而不是仅仅依赖人工编写的规则。这使得智能体能够处理更复杂的任务。
+
+### 第三阶段：大语言模型时代
+
+大语言模型（LLM）的出现彻底改变了智能体的面貌。现代智能体能够：
+
+1. **理解自然语言**：与用户进行流畅的对话
+2. **推理和规划**：将复杂任务分解为可执行的步骤
+3. **使用工具**：调用 API、执行代码、查询数据库
+4. **学习和记忆**：从交互中学习，积累知识
+
+## 现代智能体的架构
+
+一个典型的现代智能体通常包含以下组件：
+
+### 1. 感知模块
+
+负责接收和解析来自环境的信息，包括：
+
+- 用户输入（文本、语音、图像）
+- 系统状态
+- 外部事件
+
+### 2. 推理引擎
+
+智能体的"大脑"，负责：
+
+- 理解任务目标
+- 制定行动计划
+- 处理不确定性
+
+### 3. 行动模块
+
+执行具体的操作，例如：
+
+- 调用工具或 API
+- 生成响应
+- 修改环境状态
+
+### 4. 记忆系统
+
+存储和管理信息：
+
+- **短期记忆**：当前对话的上下文
+- **长期记忆**：积累的知识和经验
+
+## 智能体的应用场景
+
+现代智能体已经在多个领域展现出强大的能力：
+
+| 领域 | 应用示例 |
+|------|----------|
+| 客户服务 | 智能客服、技术支持 |
+| 编程开发 | 代码生成、Bug 修复 |
+| 数据分析 | 报表生成、洞察提取 |
+| 内容创作 | 文章写作、视频脚本 |
+| 个人助理 | 日程管理、信息整理 |
+
+## 未来展望
+
+智能体技术正在快速发展，我们可以期待：
+
+- **更强的自主性**：能够独立完成复杂任务
+- **更好的协作能力**：多个智能体协同工作
+- **更深的领域专长**：在特定领域达到专家水平
+- **更自然的交互**：无缝融入日常生活
+
+## 结语
+
+智能体代表着 AI 应用的一个重要方向，它们不仅仅是工具，更是能够自主思考、学习和行动的伙伴。在这个系列中，我将持续记录智能体技术的演进，分享实践经验和思考。
+
+> "未来已来，只是分布不均。" —— 威廉·吉布森
+
+---
+
+*如果你也对智能体感兴趣，欢迎关注我的博客，一起探索 AI 的无限可能。*
+f:["$","div",null,{"className":"min-h-screen bg-gray-50","children":[["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6","children":["$","$L5",null,{"href":"/blog","className":"inline-flex items-center text-gray-600 hover:text-indigo-600 transition-colors","children":[["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]],"className":"lucide-arrow-left w-4 h-4 mr-2"}],"返回文章列表"]}]}],["$","article",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-20","children":[["$","header",null,{"className":"bg-white rounded-2xl border border-gray-100 p-8 sm:p-12 mb-8","children":[["$","div",null,{"className":"flex items-center gap-4 mb-6","children":[["$","span",null,{"className":"px-3 py-1 text-sm font-medium text-indigo-600 bg-indigo-50 rounded-full","children":"入门指南"}],["$","div",null,{"className":"flex items-center text-gray-400 text-sm","children":[["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"M8 2v4","key":"1cmpym"}],["path",{"d":"M16 2v4","key":"4m81vk"}],["rect",{"width":"18","height":"18","x":"3","y":"4","rx":"2","key":"1hopcy"}],["path",{"d":"M3 10h18","key":"8toen8"}]],"className":"lucide-calendar w-4 h-4 mr-1"}],"2024年4月8日"]}],["$","div",null,{"className":"flex items-center text-gray-400 text-sm","children":[["$","$L6",null,{"ref":"$undefined","iconNode":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 6v6l4 2","key":"mmk7yg"}]],"className":"lucide-clock w-4 h-4 mr-1"}],3," 分钟阅读"]}]]}],["$","h1",null,{"className":"text-3xl sm:text-4xl font-bold text-gray-900 mb-4","children":"智能体进化之路：从脚本到自主系统"}],["$","p",null,{"className":"text-xl text-gray-600 mb-6","children":"介绍智能体的概念、发展历程，以及为什么它们代表着 AI 应用的未来方向。"}],["$","div",null,{"className":"flex flex-wrap gap-2","children":[["$","span","智能体",{"className":"inline-flex items-center px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full","children":[["$","$L6",null,{"ref":"$undefined","iconNode":[["path",{"d":"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z","key":"vktsd0"}],["circle",{"cx":"7.5","cy":"7.5","r":".5","fill":"currentColor","key":"kqv944"}]],"className":"lucide-tag w-3 h-3 mr-1"}],"智能体"]}],["$","span","AI",{"className":"inline-flex items-center px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full","children":[["$","$L6",null,{"ref":"$undefined","iconNode":"$f:props:children:1:props:children:0:props:children:3:props:children:0:props:children:0:props:iconNode","className":"lucide-tag w-3 h-3 mr-1"}],"AI"]}],["$","span","Agent",{"className":"inline-flex items-center px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full","children":[["$","$L6",null,{"ref":"$undefined","iconNode":"$f:props:children:1:props:children:0:props:children:3:props:children:0:props:children:0:props:iconNode","className":"lucide-tag w-3 h-3 mr-1"}],"Agent"]}],["$","span","LLM",{"className":"inline-flex items-center px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full","children":[["$","$L6",null,{"ref":"$undefined","iconNode":"$f:props:children:1:props:children:0:props:children:3:props:children:0:props:children:0:props:iconNode","className":"lucide-tag w-3 h-3 mr-1"}],"LLM"]}]]}]]}],["$","div",null,{"className":"bg-white rounded-2xl border border-gray-100 p-8 sm:p-12","children":["$","$L18",null,{"content":"$19"}]}]]}],"$L1a"]}]
+1a:["$","div",null,{"className":"max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-20","children":["$","div",null,{"className":"flex justify-between items-center","children":[["$","$L5",null,{"href":"/blog","className":"inline-flex items-center px-4 py-2 rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50 transition-colors","children":[["$","$L6",null,{"ref":"$undefined","iconNode":"$f:props:children:0:props:children:props:children:0:props:iconNode","className":"lucide-arrow-left w-4 h-4 mr-2"}],"所有文章"]}],["$","$L5",null,{"href":"/timeline","className":"inline-flex items-center px-4 py-2 rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 transition-colors","children":"查看时间线"}]]}]}]
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1b:I[79594,["/_next/static/chunks/0sp40.t52w~eo.js","/_next/static/chunks/12fcqodr4i8_d.js"],"IconMark"]
+12:null
+17:[["$","title","0",{"children":"智能体进化之路：从脚本到自主系统 | 智能体进化之路"}],["$","meta","1",{"name":"description","content":"介绍智能体的概念、发展历程，以及为什么它们代表着 AI 应用的未来方向。"}],["$","meta","2",{"name":"author","content":"Agent Evolution"}],["$","meta","3",{"name":"keywords","content":"AI,智能体,Agent,人工智能,进化,博客"}],["$","link","4",{"rel":"icon","href":"/favicon.ico?favicon.0x3dzn~oxb6tn.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L1b","5",{}]]
